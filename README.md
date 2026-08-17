@@ -36,12 +36,6 @@ This repository contains an end-to-end Power BI analytics project designed to ev
 
 ## Key DAX Measures
 
-### Total Profit Calculation
-```dax
-Total Profit = 
-SUM(
-    Sales_Fact[Profit])
-
 ### Revenue Prior Year Calculation
 ```dax
 Revenue PY = 
@@ -49,4 +43,13 @@ CALCULATE(
     [Total Revenue],
     SAMEPERIODLASTYEAR('Calendar'[Date])
 )
+```
+
+### Total Profit Calculation
+```dax
+Total Profit = 
+SUM(
+    Sales_Fact[Profit])
+```
+
 
