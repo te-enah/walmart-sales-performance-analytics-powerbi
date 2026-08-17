@@ -25,13 +25,14 @@ This repository contains an end-to-end Power BI analytics project designed to ev
 
 ---
 
-## Tools & Technologies
 
-## BI Tool:
-* **Power BI Desktop
-* **Data Modeling: Star Schema / Relational Modeling
-* **Calculations: DAX (Data Analysis Expressions)
-* **Data Prep: Power Query
+## Tools & Technologies
+### BI Tool:
+* Power BI Desktop
+* Data Modeling: Star Schema / Relational Modeling
+* Calculations: DAX (Data Analysis Expressions)
+* Data Prep: Power Query
+
 
 ## Key DAX Measures
 
@@ -41,6 +42,8 @@ Total Profit =
 SUM(
     Sales_Fact[Profit])
 
+### Revenue Prior Year Calculation
+```dax
 Revenue PY = 
 CALCULATE(
     [Total Revenue],
