@@ -30,7 +30,6 @@ This repository contains an end-to-end Power BI analytics project designed to ev
 ### Total Profit Calculation
 ```dax
 Total Profit = 
-SUMX(
-    sale_fact,
-    sale_fact[Total_Price] * sale_fact[Profit_Margin]
-)
+SUM(
+    Sales_Fact[Profit])
+
